@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MiniTask.Api/MiniTask.Api.csproj" />
+  <Project Path="MiniTask.Application/MiniTask.Application.csproj" />
+  <Project Path="MiniTask.Domain/MiniTask.Domain.csproj" />
+  <Project Path="MiniTask.InfraStructure/MiniTask.InfraStructure.csproj" />
+</Solution>
